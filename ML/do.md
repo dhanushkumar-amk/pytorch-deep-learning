@@ -2,13 +2,13 @@
 
 ## 1. Programming and data foundations
 
-- [ ] Python — functions, collections, modules, and exceptions
-- [ ] Jupyter notebooks, virtual environments, and dependency management
-- [ ] NumPy — arrays, indexing, broadcasting, and vectorized operations
-- [ ] pandas — filtering, joins, grouping, and aggregation
-- [ ] SQL — SELECT, JOIN, GROUP BY, and window functions
-- [ ] Data visualization — distributions, scatterplots, and trends
-- [ ] Git — commits, branches, and reproducible project setup
+- [x] Python — functions, collections, modules, and exceptions
+- [x] Jupyter notebooks, virtual environments, and dependency management
+- [x] NumPy — arrays, indexing, broadcasting, and vectorized operations
+- [x] pandas — filtering, joins, grouping, and aggregation
+- [x] SQL — SELECT, JOIN, GROUP BY, and window functions
+- [x] Data visualization — distributions, scatterplots, and trends
+- [x] Git — commits, branches, and reproducible project setup
 
 ## 2. Math for machine learning
 
