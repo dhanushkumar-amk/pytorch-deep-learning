@@ -1,154 +1,469 @@
-# End-to-end machine learning roadmap
 
-## 1. Programming and data foundations
+# Complete Machine Learning Roadmap
 
-- [x] Python — functions, collections, modules, and exceptions
-- [x] Jupyter notebooks, virtual environments, and dependency management
-- [x] NumPy — arrays, indexing, broadcasting, and vectorized operations
-- [x] pandas — filtering, joins, grouping, and aggregation
-- [x] SQL — SELECT, JOIN, GROUP BY, and window functions
-- [x] Data visualization — distributions, scatterplots, and trends
-- [x] Git — commits, branches, and reproducible project setup
+### Beginner → Intermediate → Advanced
 
-## 2. Math for machine learning
+**Goal:** Master Machine Learning concepts, algorithms, evaluation techniques, and Reinforcement Learning.
 
-- [ ] Linear algebra — vectors, matrices, dot products, and matrix multiplication
-- [ ] Probability — random variables, distributions, and conditional probability
-- [ ] Bayes’ theorem
-- [ ] Statistics — mean, variance, sampling, and correlation
-- [ ] Statistical inference — confidence intervals and hypothesis testing
-- [ ] Calculus — derivatives, partial derivatives, and gradients
-- [ ] Optimization — objective functions and gradient descent
+**Daily Target:** 2–3 concepts  
+**Study Time:** 1.5–2 hours per day  
+**Estimated Duration:** 12–16 weeks
 
-## 3. Main types of machine learning
+---
 
-- [ ] Supervised learning — predict from labeled examples
-- [ ] Unsupervised learning — find patterns in unlabeled data
-- [ ] Semi-supervised learning — use labeled and unlabeled examples together
-- [ ] Self-supervised learning — derive training targets from the data itself
-- [ ] Reinforcement learning — learn actions from rewards over time
+## Phase 1: Machine Learning Fundamentals
 
-## 4. Define the problem and prepare the data
+- [ ] What is Machine Learning?
+- [ ] Traditional Programming vs Machine Learning
+- [ ] Types of Machine Learning
+- [ ] Supervised Learning
+- [ ] Unsupervised Learning
+- [ ] Semi-Supervised Learning
+- [ ] Self-Supervised Learning
+- [ ] Reinforcement Learning
+- [ ] Features, Labels, and Samples
+- [ ] Training, Validation, and Test Sets
+- [ ] Parameters vs Hyperparameters
+- [ ] Regression vs Classification
+- [ ] Generalization
+- [ ] Overfitting vs Underfitting
+- [ ] Bias-Variance Tradeoff
+- [ ] Data Leakage
+- [ ] Machine Learning Workflow
 
-- [ ] Define the prediction target, who uses it, and when it is needed
-- [ ] Decide what a useful result looks like and choose a simple baseline
-- [ ] Collect and inspect data, labels, and available features
-- [ ] Explore distributions, relationships, duplicates, and missing values
-- [ ] Split data into training, validation, and test sets
-- [ ] Choose random, stratified, group-based, or time-based splits
-- [ ] Identify data leakage and check which features exist at prediction time
-- [ ] Handle missing values and encode categorical features
-- [ ] Scale numerical features where the model needs it
-- [ ] Engineer features and fit preprocessing on training data
-- [ ] Build a scikit-learn Pipeline for preprocessing and modeling
+---
 
-## 5. Supervised learning
+## Phase 2: Data Preprocessing & Feature Engineering
 
-- [ ] Regression — predict a numeric value
-- [ ] Binary classification — predict one of two classes
-- [ ] Multiclass and multilabel classification
-- [ ] Linear regression
-- [ ] Ridge, Lasso, and Elastic Net
-- [ ] Logistic regression
-- [ ] k-nearest neighbors
+- [ ] Data Cleaning
+- [ ] Missing Value Handling
+- [ ] Duplicate Detection
+- [ ] Outlier Detection
+- [ ] One-Hot Encoding
+- [ ] Label Encoding
+- [ ] Ordinal Encoding
+- [ ] Target Encoding
+- [ ] Feature Scaling
+- [ ] Standardization
+- [ ] Min-Max Normalization
+- [ ] Robust Scaling
+- [ ] Log Transformation
+- [ ] Feature Engineering
+- [ ] Feature Selection
+- [ ] Filter Methods
+- [ ] Wrapper Methods
+- [ ] Embedded Methods
+- [ ] Train-Test Split
+- [ ] Stratified Sampling
+- [ ] Group-Based Splitting
+- [ ] Time-Based Splitting
+- [ ] Class Imbalance
+- [ ] Oversampling and Undersampling
+- [ ] SMOTE
+- [ ] Data Leakage Prevention
+
+---
+
+## Phase 3: Supervised Learning — Regression
+
+### Regression Algorithms
+
+- [ ] Simple Linear Regression
+- [ ] Multiple Linear Regression
+- [ ] Polynomial Regression
+- [ ] Ridge Regression
+- [ ] Lasso Regression
+- [ ] Elastic Net Regression
+- [ ] Decision Tree Regression
+- [ ] Random Forest Regression
+- [ ] Support Vector Regression (SVR)
+- [ ] Gradient Boosting Regression
+- [ ] XGBoost Regression
+- [ ] LightGBM Regression
+- [ ] CatBoost Regression
+
+### Regression Concepts
+
+- [ ] Linear Regression Assumptions
+- [ ] Cost Functions
+- [ ] Gradient Descent
+- [ ] Regularization
+- [ ] Multicollinearity
+- [ ] Residual Analysis
+
+### Regression Evaluation
+
+- [ ] Mean Absolute Error (MAE)
+- [ ] Mean Squared Error (MSE)
+- [ ] Root Mean Squared Error (RMSE)
+- [ ] R-Squared (R²)
+- [ ] Adjusted R-Squared
+- [ ] Mean Absolute Percentage Error (MAPE)
+
+---
+
+## Phase 4: Supervised Learning — Classification
+
+### Classification Algorithms
+
+- [ ] Logistic Regression
+- [ ] K-Nearest Neighbors (KNN)
 - [ ] Naive Bayes
-- [ ] Support vector machines — SVC and SVR
-- [ ] Decision trees
-- [ ] Bagging and random forests
-- [ ] Gradient boosting
+- [ ] Decision Tree Classifier
+- [ ] Random Forest Classifier
+- [ ] Support Vector Machine (SVM)
+- [ ] AdaBoost
+- [ ] Gradient Boosting Classifier
+- [ ] XGBoost Classifier
+- [ ] LightGBM Classifier
+- [ ] CatBoost Classifier
+
+### Classification Concepts
+
+- [ ] Binary Classification
+- [ ] Multiclass Classification
+- [ ] Multilabel Classification
+- [ ] Decision Boundaries
+- [ ] Class Probabilities
+- [ ] Sigmoid Function
+- [ ] Softmax Function
+- [ ] Classification Thresholds
+- [ ] Class Imbalance
+- [ ] Probability Calibration
+
+### Classification Evaluation
+
+- [ ] Confusion Matrix
+- [ ] Accuracy
+- [ ] Precision
+- [ ] Recall
+- [ ] F1 Score
+- [ ] Specificity
+- [ ] ROC Curve
+- [ ] ROC-AUC
+- [ ] Precision-Recall Curve
+- [ ] PR-AUC
+- [ ] Log Loss
+
+---
+
+## Phase 5: Unsupervised Learning
+
+### Clustering
+
+- [ ] What is Clustering?
+- [ ] K-Means Clustering
+- [ ] K-Means++ Initialization
+- [ ] Hierarchical Clustering
+- [ ] DBSCAN
+- [ ] HDBSCAN
+- [ ] Gaussian Mixture Models (GMM)
+- [ ] Expectation-Maximization (EM)
+
+### Clustering Evaluation
+
+- [ ] Elbow Method
+- [ ] Silhouette Score
+- [ ] Davies-Bouldin Index
+- [ ] Distance Metrics
+
+### Dimensionality Reduction
+
+- [ ] Principal Component Analysis (PCA)
+- [ ] Singular Value Decomposition (SVD)
+- [ ] Truncated SVD
+- [ ] t-SNE
+- [ ] UMAP
+- [ ] Independent Component Analysis (ICA)
+
+### Anomaly Detection
+
+- [ ] Isolation Forest
+- [ ] Local Outlier Factor (LOF)
+- [ ] One-Class SVM
+
+### Association Rule Learning
+
+- [ ] Apriori Algorithm
+- [ ] FP-Growth
+- [ ] Support
+- [ ] Confidence
+- [ ] Lift
+
+---
+
+## Phase 6: Model Training & Evaluation
+
+- [ ] Holdout Validation
+- [ ] K-Fold Cross-Validation
+- [ ] Stratified K-Fold
+- [ ] Group K-Fold
+- [ ] Time-Series Cross-Validation
+- [ ] Hyperparameter Tuning
+- [ ] Grid Search
+- [ ] Random Search
+- [ ] Bayesian Optimization
+- [ ] Learning Curves
+- [ ] Validation Curves
+- [ ] Regularization
+- [ ] Early Stopping
+- [ ] Baseline Models
+- [ ] Model Selection
+- [ ] Model Comparison
+- [ ] Error Analysis
+- [ ] Feature Importance
+- [ ] Permutation Importance
+- [ ] SHAP
+- [ ] Probability Calibration
+- [ ] Threshold Optimization
+
+---
+
+## Phase 7: Ensemble Learning
+
+- [ ] What is Ensemble Learning?
+- [ ] Bagging
+- [ ] Boosting
+- [ ] Stacking
+- [ ] Voting Classifiers
+- [ ] Random Forest
+- [ ] Extra Trees
+- [ ] AdaBoost
+- [ ] Gradient Boosting
 - [ ] XGBoost
 - [ ] LightGBM
 - [ ] CatBoost
+- [ ] Bias and Variance in Ensembles
+- [ ] Out-of-Bag Evaluation
 
-## 6. Evaluation and model improvement
+---
 
-- [ ] Regression metrics — MAE, RMSE, and R²
-- [ ] Classification metrics — confusion matrix, precision, recall, and F1
-- [ ] ROC-AUC and precision–recall curves
-- [ ] Class imbalance and decision thresholds
-- [ ] Probability calibration
-- [ ] Cross-validation with splits that match the problem
-- [ ] Overfitting, underfitting, and bias–variance tradeoff
-- [ ] Regularization and early stopping
-- [ ] Hyperparameter tuning — random search and grid search
-- [ ] Compare models on the same data splits and metrics
-- [ ] Run error analysis by data segment and inspect individual failures
-- [ ] Interpret model behavior with permutation importance or SHAP
-- [ ] Evaluate the selected model on the held-out test set
+## Phase 8: Advanced Machine Learning
 
-## 7. Unsupervised learning
+### Probabilistic Machine Learning
 
-- [ ] Clustering — k-means, hierarchical clustering, and DBSCAN
-- [ ] Choose distance measures and understand how scaling affects clusters
-- [ ] Evaluate clusters with silhouette score and domain checks
-- [ ] Dimensionality reduction — PCA
-- [ ] Visualize high-dimensional data with t-SNE or UMAP
-- [ ] Anomaly detection — Isolation Forest
+- [ ] Maximum Likelihood Estimation (MLE)
+- [ ] Maximum A Posteriori (MAP)
+- [ ] Bayesian Inference
+- [ ] Bayesian Networks
+- [ ] Gaussian Mixture Models
+- [ ] Hidden Markov Models (HMM)
+- [ ] Probabilistic Graphical Models
 
-## 8. Production ML and MLOps
+### Other Learning Methods
 
-- [ ] Turn notebook experiments into a reproducible training pipeline
-- [ ] Track dataset versions, code versions, model versions, and experiments
-- [ ] Save preprocessing and the trained model together
-- [ ] Test feature transformations and prediction inputs
-- [ ] Serve predictions through an API or run them as a batch job
-- [ ] Package the application with Docker
-- [ ] Deploy and measure latency, throughput, and cost
-- [ ] Monitor input quality, data drift, and model performance
-- [ ] Understand concept drift — the relationship between inputs and outcomes changes
-- [ ] Collect new outcomes and define when to retrain
-- [ ] Validate a new model before rollout and practice rolling back
-- [ ] Review privacy, fairness, and failure cases for the intended use
+- [ ] Semi-Supervised Learning
+- [ ] Self-Supervised Learning
+- [ ] Active Learning
+- [ ] Online Learning
+- [ ] Incremental Learning
+- [ ] Transfer Learning
+- [ ] Multi-Task Learning
+- [ ] Metric Learning
+- [ ] Concept Drift
 
-## 9. Deep learning
+---
 
-- [ ] PyTorch tensors, datasets, and data loaders
-- [ ] Neural networks — layers, activation functions, and forward passes
-- [ ] Loss functions — mean squared error and cross-entropy
-- [ ] Backpropagation and automatic differentiation
-- [ ] Optimizers — SGD and Adam
-- [ ] Write a training and validation loop
-- [ ] Debug training with loss curves and small-batch experiments
-- [ ] Dropout, normalization, learning-rate scheduling, and checkpoints
-- [ ] Embeddings and transfer learning
+## Phase 9: Time-Series Machine Learning
 
-## 10. NLP and large language models
+- [ ] Time-Series Fundamentals
+- [ ] Trend
+- [ ] Seasonality
+- [ ] Stationarity
+- [ ] Autocorrelation
+- [ ] Lag Features
+- [ ] Rolling Statistics
+- [ ] Moving Average
+- [ ] Exponential Smoothing
+- [ ] ARIMA
+- [ ] SARIMA
+- [ ] Time-Series Feature Engineering
+- [ ] Forecasting Evaluation
+- [ ] Walk-Forward Validation
+- [ ] Time-Series Data Leakage
 
-- [ ] NLP basics — text classification and information extraction
-- [ ] Bag of words, n-grams, and TF-IDF
-- [ ] Build a text classification baseline with logistic regression
-- [ ] Tokenization and text embeddings
-- [ ] Attention and transformer architectures
-- [ ] Language modeling — next-token and masked-token prediction
-- [ ] Use a pretrained model and evaluate it on your own examples
-- [ ] Fine-tuning and parameter-efficient fine-tuning such as LoRA
-- [ ] Semantic search and retrieval-augmented generation (RAG)
-- [ ] Evaluate retrieval, answer accuracy, grounding, latency, and cost
+---
 
-## 11. Computer vision
+## Phase 10: Recommendation Systems
 
-- [ ] Image preprocessing and augmentation
-- [ ] Convolutional neural networks (CNNs)
-- [ ] Image classification with a pretrained model
-- [ ] Object detection and intersection over union (IoU)
-- [ ] Image segmentation
+- [ ] Recommendation System Fundamentals
+- [ ] Popularity-Based Recommendations
+- [ ] Content-Based Filtering
+- [ ] Collaborative Filtering
+- [ ] User-Based Collaborative Filtering
+- [ ] Item-Based Collaborative Filtering
+- [ ] User-Item Interaction Matrix
+- [ ] Matrix Factorization
+- [ ] Singular Value Decomposition for Recommendations
+- [ ] Implicit Feedback
+- [ ] Cold Start Problem
+- [ ] Candidate Retrieval
+- [ ] Ranking
+- [ ] Precision@K
+- [ ] Recall@K
+- [ ] NDCG@K
 
-## 12. Time series and recommendation systems
+---
 
-- [ ] Time series — trend, seasonality, lag features, and rolling statistics
-- [ ] Forecasting — naive baselines and time-based backtesting
-- [ ] Recommendations — popularity baselines and collaborative filtering
-- [ ] Candidate retrieval and ranking
-- [ ] Ranking metrics — Recall@K and NDCG@K
+## Phase 11: Reinforcement Learning Fundamentals
 
-## 13. Reinforcement learning
+### RL Basics
 
-- [ ] Agents, environments, states, actions, and rewards
-- [ ] Markov decision processes
-- [ ] Policies, value functions, and discounted returns
-- [ ] Exploration versus exploitation
-- [ ] Multi-armed bandits
-- [ ] Bellman equations
-- [ ] Tabular Q-learning
-- [ ] Build and evaluate an agent in a grid world
-- [ ] Deep Q-networks and policy gradients
+- [ ] What is Reinforcement Learning?
+- [ ] Agent and Environment
+- [ ] State
+- [ ] Action
+- [ ] Reward
+- [ ] Policy
+- [ ] Episode
+- [ ] Trajectory
+- [ ] Return
+- [ ] Discount Factor (Gamma)
+- [ ] Exploration vs Exploitation
+- [ ] Multi-Armed Bandits
+- [ ] Epsilon-Greedy Strategy
+- [ ] Markov Decision Process (MDP)
+
+### Value-Based Reinforcement Learning
+
+- [ ] State-Value Function V(s)
+- [ ] Action-Value Function Q(s,a)
+- [ ] Bellman Equation
+- [ ] Bellman Optimality Equation
+- [ ] Dynamic Programming
+- [ ] Policy Evaluation
+- [ ] Policy Iteration
+- [ ] Value Iteration
+- [ ] Monte Carlo Methods
+- [ ] Temporal Difference Learning
+- [ ] SARSA
+- [ ] Q-Learning
+- [ ] Expected SARSA
+
+---
+
+## Phase 12: Advanced Reinforcement Learning
+
+**Prerequisite:** Neural network fundamentals.
+
+### Deep Reinforcement Learning
+
+- [ ] Deep Q-Networks (DQN)
+- [ ] Experience Replay
+- [ ] Target Networks
+- [ ] Double DQN
+- [ ] Dueling DQN
+- [ ] Policy Gradient Methods
+- [ ] REINFORCE Algorithm
+- [ ] Actor-Critic Methods
+- [ ] Advantage Function
+- [ ] Generalized Advantage Estimation (GAE)
+- [ ] Proximal Policy Optimization (PPO)
+- [ ] Deep Deterministic Policy Gradient (DDPG)
+- [ ] Soft Actor-Critic (SAC)
+- [ ] Model-Based Reinforcement Learning
+- [ ] Model-Free Reinforcement Learning
+- [ ] Offline Reinforcement Learning
+- [ ] Reward Shaping
+- [ ] Reward Hacking
+
+### RL-Related Preference Optimization
+
+- [ ] Reward Modeling
+- [ ] Preference Learning
+- [ ] Reinforcement Learning from Human Feedback (RLHF)
+- [ ] KL Regularization
+- [ ] Direct Preference Optimization (DPO)
+- [ ] Group Relative Policy Optimization (GRPO)
+- [ ] Reinforcement Learning with Verifiable Rewards (RLVR)
+
+**Note:** DPO is a preference optimization method, not a conventional reinforcement learning algorithm.
+
+---
+
+## Phase 13: Machine Learning Theory & Advanced Concepts
+
+- [ ] Empirical Risk Minimization
+- [ ] Structural Risk Minimization
+- [ ] Generalization Error
+- [ ] Training Error vs Test Error
+- [ ] Bias-Variance Decomposition
+- [ ] Curse of Dimensionality
+- [ ] No Free Lunch Theorem
+- [ ] Occam's Razor
+- [ ] VC Dimension — Introduction
+- [ ] Statistical Learning Theory — Introduction
+- [ ] Distribution Shift
+- [ ] Covariate Shift
+- [ ] Label Shift
+- [ ] Dataset Shift
+- [ ] Model Robustness
+- [ ] Adversarial Examples — Introduction
+- [ ] Model Fairness
+- [ ] Explainable Machine Learning
+- [ ] Causal Inference — Introduction
+
+---
+
+## Recommended Learning Order
+
+1. Machine Learning Fundamentals
+2. Data Preprocessing & Feature Engineering
+3. Supervised Learning — Regression
+4. Supervised Learning — Classification
+5. Unsupervised Learning
+6. Model Training & Evaluation
+7. Ensemble Learning
+8. Advanced Machine Learning
+9. Time-Series Machine Learning
+10. Recommendation Systems
+11. Reinforcement Learning Fundamentals
+12. Neural Network Fundamentals (Prerequisite)
+13. Advanced Reinforcement Learning
+14. Machine Learning Theory & Advanced Concepts
+
+---
+
+## Daily Learning Strategy
+
+### Daily Target: 2–3 Concepts
+
+**Total Study Time: 1.5–2 Hours**
+
+- 30 minutes — Understand concepts and intuition
+- 30 minutes — Understand algorithm mathematics
+- 30–45 minutes — Practice with examples
+- 15 minutes — Revision and self-assessment
+
+### Learning Rules
+
+- Learn concepts in the given order.
+- Understand the intuition before mathematics.
+- Learn how each algorithm works internally.
+- Compare similar algorithms.
+- Understand advantages and limitations.
+- Learn when to use each algorithm.
+- Revise completed concepts regularly.
+- Spend extra time on difficult algorithms.
+
+---
+
+## Progress Tracking
+
+- [ ] Phase 1: ML Fundamentals
+- [ ] Phase 2: Data Preprocessing
+- [ ] Phase 3: Regression
+- [ ] Phase 4: Classification
+- [ ] Phase 5: Unsupervised Learning
+- [ ] Phase 6: Model Evaluation
+- [ ] Phase 7: Ensemble Learning
+- [ ] Phase 8: Advanced ML
+- [ ] Phase 9: Time-Series ML
+- [ ] Phase 10: Recommendation Systems
+- [ ] Phase 11: RL Fundamentals
+- [ ] Phase 12: Advanced RL
+- [ ] Phase 13: Advanced ML Theory
+
+---
+
+**Final Goal:** Build a strong theoretical understanding of classical Machine Learning and Reinforcement Learning before specializing further in Deep Learning and AI Engineering.
