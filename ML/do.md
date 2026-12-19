@@ -35,32 +35,32 @@
 
 ## Phase 2: Data Preprocessing & Feature Engineering
 
-- [ ] Data Cleaning
-- [ ] Missing Value Handling
-- [ ] Duplicate Detection
-- [ ] Outlier Detection
-- [ ] One-Hot Encoding
-- [ ] Label Encoding
-- [ ] Ordinal Encoding
-- [ ] Target Encoding
-- [ ] Feature Scaling
-- [ ] Standardization
-- [ ] Min-Max Normalization
-- [ ] Robust Scaling
-- [ ] Log Transformation
-- [ ] Feature Engineering
-- [ ] Feature Selection
-- [ ] Filter Methods
-- [ ] Wrapper Methods
-- [ ] Embedded Methods
-- [ ] Train-Test Split
-- [ ] Stratified Sampling
-- [ ] Group-Based Splitting
-- [ ] Time-Based Splitting
-- [ ] Class Imbalance
-- [ ] Oversampling and Undersampling
-- [ ] SMOTE
-- [ ] Data Leakage Prevention
+- [x] Data Cleaning
+- [x] Missing Value Handling
+- [x] Duplicate Detection
+- [x] Outlier Detection
+- [x] One-Hot Encoding
+- [x] Label Encoding
+- [x] Ordinal Encoding
+- [x] Target Encoding
+- [x] Feature Scaling
+- [x] Standardization
+- [x] Min-Max Normalization
+- [x] Robust Scaling
+- [x] Log Transformation
+- [x] Feature Engineering
+- [x] Feature Selection
+- [x] Filter Methods
+- [x] Wrapper Methods
+- [x] Embedded Methods
+- [x] Train-Test Split
+- [x] Stratified Sampling
+- [x] Group-Based Splitting
+- [x] Time-Based Splitting
+- [x] Class Imbalance
+- [x] Oversampling and Undersampling
+- [x] SMOTE
+- [x] Data Leakage Prevention
 
 ---
 
@@ -451,7 +451,7 @@
 ## Progress Tracking
 
 - [ ] Phase 1: ML Fundamentals
-- [ ] Phase 2: Data Preprocessing
+- [x] Phase 2: Data Preprocessing
 - [ ] Phase 3: Regression
 - [ ] Phase 4: Classification
 - [ ] Phase 5: Unsupervised Learning
