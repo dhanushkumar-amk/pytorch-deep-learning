@@ -13,23 +13,23 @@
 
 ## Phase 1: Machine Learning Fundamentals
 
-- [ ] What is Machine Learning?
-- [ ] Traditional Programming vs Machine Learning
-- [ ] Types of Machine Learning
-- [ ] Supervised Learning
-- [ ] Unsupervised Learning
-- [ ] Semi-Supervised Learning
-- [ ] Self-Supervised Learning
-- [ ] Reinforcement Learning
-- [ ] Features, Labels, and Samples
-- [ ] Training, Validation, and Test Sets
-- [ ] Parameters vs Hyperparameters
-- [ ] Regression vs Classification
-- [ ] Generalization
-- [ ] Overfitting vs Underfitting
-- [ ] Bias-Variance Tradeoff
-- [ ] Data Leakage
-- [ ] Machine Learning Workflow
+- [x] What is Machine Learning?
+- [x] Traditional Programming vs Machine Learning
+- [x] Types of Machine Learning
+- [x] Supervised Learning
+- [x] Unsupervised Learning
+- [x] Semi-Supervised Learning
+- [x] Self-Supervised Learning
+- [x] Reinforcement Learning
+- [x] Features, Labels, and Samples
+- [x] Training, Validation, and Test Sets
+- [x] Parameters vs Hyperparameters
+- [x] Regression vs Classification
+- [x] Generalization
+- [x] Overfitting vs Underfitting
+- [x] Bias-Variance Tradeoff
+- [x] Data Leakage
+- [x] Machine Learning Workflow
 
 ---
 
