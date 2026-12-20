@@ -1,4 +1,3 @@
-
 # Complete Machine Learning Roadmap
 
 ### Beginner → Intermediate → Advanced
@@ -68,19 +67,19 @@
 
 ### Regression Algorithms
 
-- [ ] Simple Linear Regression
-- [ ] Multiple Linear Regression
-- [ ] Polynomial Regression
-- [ ] Ridge Regression
-- [ ] Lasso Regression
-- [ ] Elastic Net Regression
-- [ ] Decision Tree Regression
-- [ ] Random Forest Regression
-- [ ] Support Vector Regression (SVR)
-- [ ] Gradient Boosting Regression
-- [ ] XGBoost Regression
-- [ ] LightGBM Regression
-- [ ] CatBoost Regression
+- [x] Simple Linear Regression
+- [x] Multiple Linear Regression
+- [x] Polynomial Regression
+- [x] Ridge Regression
+- [x] Lasso Regression
+- [x] Elastic Net Regression
+- [x] Decision Tree Regression
+- [x] Random Forest Regression
+- [x] Support Vector Regression (SVR)
+- [x] Gradient Boosting Regression
+- [x] XGBoost Regression
+- [x] LightGBM Regression
+- [x] CatBoost Regression
 
 ### Regression Concepts
 
