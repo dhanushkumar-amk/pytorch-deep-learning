@@ -83,21 +83,21 @@
 
 ### Regression Concepts
 
-- [ ] Linear Regression Assumptions
-- [ ] Cost Functions
-- [ ] Gradient Descent
-- [ ] Regularization
-- [ ] Multicollinearity
-- [ ] Residual Analysis
+- [x] Linear Regression Assumptions
+- [x] Cost Functions
+- [x] Gradient Descent
+- [x] Regularization
+- [x] Multicollinearity
+- [x] Residual Analysis
 
 ### Regression Evaluation
 
-- [ ] Mean Absolute Error (MAE)
-- [ ] Mean Squared Error (MSE)
-- [ ] Root Mean Squared Error (RMSE)
-- [ ] R-Squared (R²)
-- [ ] Adjusted R-Squared
-- [ ] Mean Absolute Percentage Error (MAPE)
+- [x] Mean Absolute Error (MAE)
+- [x] Mean Squared Error (MSE)
+- [x] Root Mean Squared Error (RMSE)
+- [x] R-Squared (R²)
+- [x] Adjusted R-Squared
+- [x] Mean Absolute Percentage Error (MAPE)
 
 ---
 
