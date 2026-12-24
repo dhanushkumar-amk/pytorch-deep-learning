@@ -105,44 +105,44 @@
 
 ### Classification Algorithms
 
-- [ ] Logistic Regression
-- [ ] K-Nearest Neighbors (KNN)
-- [ ] Naive Bayes
-- [ ] Decision Tree Classifier
-- [ ] Random Forest Classifier
-- [ ] Support Vector Machine (SVM)
-- [ ] AdaBoost
-- [ ] Gradient Boosting Classifier
-- [ ] XGBoost Classifier
-- [ ] LightGBM Classifier
-- [ ] CatBoost Classifier
+- [x] Logistic Regression
+- [x] K-Nearest Neighbors (KNN)
+- [x] Naive Bayes
+- [x] Decision Tree Classifier
+- [x] Random Forest Classifier
+- [x] Support Vector Machine (SVM)
+- [x] AdaBoost
+- [x] Gradient Boosting Classifier
+- [x] XGBoost Classifier
+- [x] LightGBM Classifier
+- [x] CatBoost Classifier
 
 ### Classification Concepts
 
-- [ ] Binary Classification
-- [ ] Multiclass Classification
-- [ ] Multilabel Classification
-- [ ] Decision Boundaries
-- [ ] Class Probabilities
-- [ ] Sigmoid Function
-- [ ] Softmax Function
-- [ ] Classification Thresholds
-- [ ] Class Imbalance
-- [ ] Probability Calibration
+- [x] Binary Classification
+- [x] Multiclass Classification
+- [x] Multilabel Classification
+- [x] Decision Boundaries
+- [x] Class Probabilities
+- [x] Sigmoid Function
+- [x] Softmax Function
+- [x] Classification Thresholds
+- [x] Class Imbalance
+- [x] Probability Calibration
 
 ### Classification Evaluation
 
-- [ ] Confusion Matrix
-- [ ] Accuracy
-- [ ] Precision
-- [ ] Recall
-- [ ] F1 Score
-- [ ] Specificity
-- [ ] ROC Curve
-- [ ] ROC-AUC
-- [ ] Precision-Recall Curve
-- [ ] PR-AUC
-- [ ] Log Loss
+- [x] Confusion Matrix
+- [x] Accuracy
+- [x] Precision
+- [x] Recall
+- [x] F1 Score
+- [x] Specificity
+- [x] ROC Curve
+- [x] ROC-AUC
+- [x] Precision-Recall Curve
+- [x] PR-AUC
+- [x] Log Loss
 
 ---
 
